@@ -1,0 +1,17 @@
+This will be a header file to sublike all my services such as 
+
+[[autologin]]
+[[blueman]]
+[[flatpak]]
+[[gdm]]
+[[Gvfs]]
+[[hypridle]]
+[[hyprlock]]
+[[ifuse]]
+[[MPD]]
+[[nix-options]]
+[[playerctl]]
+[[Udisks2]]
+[[uwsm]]
+[[xserver]]
+[[Yarr]]

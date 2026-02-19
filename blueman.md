@@ -1,0 +1,1 @@
+Blueman manages my bluetooth connections as a intermediary for "bluetoothctl" the SystemD service. i find this far more easy to maintain as loading direcly to SystemD can cause errors if a device is not connected/available on boot such as a keybord or phone. 

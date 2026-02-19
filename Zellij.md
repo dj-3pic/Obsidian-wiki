@@ -1,0 +1,1 @@
+the terminal Multiplexer i use written in rust and largely unmodified as any time i have tried i have made it look worse or stop working as intended due to colliding/non-colliding key-chords. 

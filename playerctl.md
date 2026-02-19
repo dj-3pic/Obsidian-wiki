@@ -1,0 +1,1 @@
+playerctl is enabled and active as it serves as a bridge with [[MPD]] and several other services, it is called by hyprland in several locations, for functions regaurding music, and (sonic) volume.
